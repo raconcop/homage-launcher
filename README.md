@@ -138,3 +138,7 @@ These are fixed in the app and can't be changed without the source:
 - `manifest.txt`, `resources.txt`: decoded app details
 - `tools/`: the scripts that made the decompiled code
 - [FONTS.md](FONTS.md): licences of the bundled fonts
+
+## License
+
+[MIT](LICENSE). The bundled fonts keep their own licences, listed in [FONTS.md](FONTS.md).
