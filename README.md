@@ -1,6 +1,8 @@
-# homage-term
+# homage-launcher
 
 An Android home screen that works like a Linux terminal. No icons, no widgets: type an app's name to open it, or a command that starts with a dot.
+
+The app calls itself "term" on the phone, and its ID is `com.homage.term`.
 
 ```text
 admin@s25:~$ .calc 18*1.0825
@@ -9,7 +11,7 @@ admin@s25:~$ .timer 10m
 timer 10:00 started (it shows under the music)
 ```
 
-**[Download homage-term-3.28.apk](https://github.com/raconcop/homage-term/raw/main/homage-term-3.28.apk)** (under 1 MB)
+**[Download homage-launcher-3.28.apk](https://github.com/raconcop/homage-launcher/raw/main/homage-launcher-3.28.apk)** (under 1 MB)
 
 ## Before you install
 
@@ -31,7 +33,7 @@ timer 10:00 started (it shows under the music)
 2. Get [Android platform-tools](https://developer.android.com/tools/releases/platform-tools) and run:
 
 ```text
-adb install homage-term-3.28.apk
+adb install homage-launcher-3.28.apk
 adb shell cmd package set-home-activity com.homage.term
 ```
 
@@ -133,7 +135,7 @@ These are fixed in the app and can't be changed without the source:
 
 ## Files
 
-- `homage-term-3.28.apk`: the app
+- `homage-launcher-3.28.apk`: the app
 - `decompiled/`: readable code, for looking only
 - `manifest.txt`, `resources.txt`: decoded app details
 - `tools/`: the scripts that made the decompiled code
