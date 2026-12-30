@@ -1,0 +1,71 @@
+Binary APK
+Package name=com.homage.term id=7f
+  type anim id=01 entryCount=1
+    resource 0x7f010000 anim/slide_out_left
+      () (file) res/anim/slide_out_left.xml type=XML
+  type drawable id=02 entryCount=1
+    resource 0x7f020000 drawable/ic_fg
+      () (file) res/drawable/ic_fg.xml type=XML
+  type font id=03 entryCount=5
+    resource 0x7f030000 font/fira_code
+      () (file) res/font/fira_code.ttf
+    resource 0x7f030001 font/hack
+      () (file) res/font/hack.ttf
+    resource 0x7f030002 font/ibm_plex_mono
+      () (file) res/font/ibm_plex_mono.ttf
+    resource 0x7f030003 font/jetbrains_mono
+      () (file) res/font/jetbrains_mono.ttf
+    resource 0x7f030004 font/ubuntu_mono
+      () (file) res/font/ubuntu_mono.ttf
+  type mipmap id=04 entryCount=1
+    resource 0x7f040000 mipmap/ic_launcher
+      (anydpi) (file) res/mipmap-anydpi-v26/ic_launcher.xml type=XML
+  type string id=05 entryCount=1
+    resource 0x7f050000 string/app_name
+      () "term"
+  type style id=06 entryCount=1
+    resource 0x7f060000 style/Homage
+      () (style) size=8 parent=0x01030129
+        0x01010031=@0x0106000d
+        0x01010054=@0x0106000d
+        0x01010099=#8098be65
+        0x01010292=true
+        0x01010435=#ff98be65
+        0x01010451=@0x0106000d
+        0x01010452=@0x0106000d
+        0x010104e0=false
+== res/drawable/ic_fg.xml
+N: android=http://schemas.android.com/apk/res/android (line=3)
+  E: vector (line=3)
+    A: http://schemas.android.com/apk/res/android:height(0x01010155)=108.000000dp
+    A: http://schemas.android.com/apk/res/android:width(0x01010159)=108.000000dp
+    A: http://schemas.android.com/apk/res/android:viewportWidth(0x01010402)=108
+    A: http://schemas.android.com/apk/res/android:viewportHeight(0x01010403)=108
+      E: path (line=6)
+        A: http://schemas.android.com/apk/res/android:fillColor(0x01010404)=#00000000
+        A: http://schemas.android.com/apk/res/android:pathData(0x01010405)="M36,40 L50,54 L36,68" (Raw: "M36,40 L50,54 L36,68")
+        A: http://schemas.android.com/apk/res/android:strokeColor(0x01010406)=#ff98be65
+        A: http://schemas.android.com/apk/res/android:strokeWidth(0x01010407)=6
+        A: http://schemas.android.com/apk/res/android:strokeLineCap(0x0101040b)=1
+        A: http://schemas.android.com/apk/res/android:strokeLineJoin(0x0101040c)=1
+      E: path (line=10)
+        A: http://schemas.android.com/apk/res/android:fillColor(0x01010404)=#00000000
+        A: http://schemas.android.com/apk/res/android:pathData(0x01010405)="M56,68 L74,68" (Raw: "M56,68 L74,68")
+        A: http://schemas.android.com/apk/res/android:strokeColor(0x01010406)=#ffbbc2cf
+        A: http://schemas.android.com/apk/res/android:strokeWidth(0x01010407)=6
+        A: http://schemas.android.com/apk/res/android:strokeLineCap(0x0101040b)=1
+== res/mipmap-anydpi-v26/ic_launcher.xml
+N: android=http://schemas.android.com/apk/res/android (line=2)
+  E: adaptive-icon (line=2)
+      E: background (line=3)
+        A: http://schemas.android.com/apk/res/android:drawable(0x01010199)=@0x0106000c
+      E: foreground (line=4)
+        A: http://schemas.android.com/apk/res/android:drawable(0x01010199)=@0x7f020000
+      E: monochrome (line=5)
+        A: http://schemas.android.com/apk/res/android:drawable(0x01010199)=@0x7f020000
+== res/anim/slide_out_left.xml
+N: android=http://schemas.android.com/apk/res/android (line=2)
+  E: translate (line=2)
+    A: http://schemas.android.com/apk/res/android:duration(0x01010198)=@0x010e0001
+    A: http://schemas.android.com/apk/res/android:fromXDelta(0x010101c6)=0.000000e+00
+    A: http://schemas.android.com/apk/res/android:toXDelta(0x010101c7)=16777215.000000%p
