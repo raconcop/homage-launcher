@@ -4,6 +4,8 @@ An Android home screen that works like a Linux terminal. No icons, no widgets: t
 
 The app calls itself "term" on the phone, and its ID is `com.homage.term`.
 
+<img src="screenshot.png" width="300" alt="The launcher showing a sum and a spinning ASCII donut in a terminal, with the prompt at the bottom">
+
 ```text
 admin@s25:~$ .calc 18*1.0825
 = 19.485
